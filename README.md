@@ -1,13 +1,52 @@
-# Project Lyrics
+# 🎵 SPOTIFY-CLONE-LYRIKS
 
-Develop an elegant React.js Music Application. 
+Discover Music and Lyrics Effortlessly, Anytime, Anywhere.
+---
+Build with the tools and framworks : 
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+![Redux](https://img.shields.io/badge/Redux-764ABC?logo=redux&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Axios](https://img.shields.io/badge/Axios-5A29E4?logo=axios&logoColor=white)
+![Tailwind](https://img.shields.io/badge/TailwindCSS-06B6D4?logo=tailwindcss&logoColor=white)
+![RapidAPI](https://img.shields.io/badge/RapidAPI-0097E6?logo=rapidapi&logoColor=white)
+![Shazam](https://img.shields.io/badge/Shazam-00C7FF?logo=shazam&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-000000?logo=markdown&logoColor=white)
 
-Check out the complete project requirements [here](https://docs.google.com/document/d/13PeFwRlPEhMw_HPyrIrInvQuKaVWnpNmcv-y3NA208s/edit?usp=sharing)
 
-# Contributing
+## 🚀 Features
 
-When contributing to this repository, please first discuss the change you wish to make via issue.
-Please note we have a [code of conduct](CODE_OF_CONDUCT.md), please follow it in all your interactions with the project.
+- 🔍 **Search Any Song** using Shazam API  
+- 🎧 **Play / Pause Music**  
+- 📈 **Trending & Top Charts**  
+- 🎭 **Artist & Song Details Pages**  
+- 📝 **Live Lyrics Display**  
+- 🌓 **Responsive UI** using Tailwind CSS  
+- ⚡ **Global State Management** with Redux Toolkit  
+- 🎛️ **Clean & Modern Player UI**  
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Usage |
+|-----------|--------|
+| **React 19** | UI Components & App Logic |
+| **Tailwind CSS** | Fast & responsive styling |
+| **Redux Toolkit** | State management |
+| **RapidAPI (Shazam)** | Music data & lyrics |
+| **React Router DOM** | Page navigation |
+| **Vite / CRA** | Project setup (choose yours) |
+
+---
+
+## 📦 Installation & Setup
+
+Clone the repository:
+
+```bash
+git clone <your-repo-url>
+cd rapid-ai-music-app
 
 
 ## System Requirements
